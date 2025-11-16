@@ -1,0 +1,125 @@
+* {
+  margin: 0;
+  padding: 0;
+  border: 0;
+  font-size: 100%;
+  font-family: inherit;
+  font-style: inherit;
+  font-weight: inherit;
+  text-decoration: none;
+  vertical-align: baseline;
+  box-sizing: inherit;
+  color: inherit;
+  background: transparent none;
+}
+html,
+body {
+  font-size: 12pt;
+  font-family: sans-serif;
+  font-style: normal;
+  font-weight: normal;
+  box-sizing: border-box;
+  color: #f8f8f2;
+  background: #282a36;
+}
+main {
+  position: absolute;
+  left: 0;
+  top: 0;
+  width: 100vw;
+  height: 100vh;
+  display: flex;
+}
+main > video {
+  width: 100%;
+  max-width: 100%;
+}
+main > video.mirror {
+  transform: scale(-1, 1);
+}
+dialog {
+  margin: auto;
+  background: #282a36;
+  border: 4px solid #f8f8f2;
+  border-radius: 1em;
+}
+#message {
+  top: calc(50vh - 1.5em);
+  height: 3em;
+  padding: 0.5em 1em;
+}
+#message.error {
+  color: #ff5555;
+  border-color: #ff5555;
+}
+#message.clickable {
+  cursor: pointer;
+}
+#toolbar {
+  bottom: 2em;
+  padding: 0 1em;
+}
+#toolbar button {
+  width: 2em;
+  height: 2em;
+  cursor: pointer;
+  margin: 0.2em 0.2em 0;
+  display: none;
+}
+#toolbar button#btn-information {
+  display: initial;
+}
+#toolbar button > svg {
+  width: 1.5em;
+  height: 1.5em;
+}
+#toolbar button path {
+  fill: none;
+  stroke-width: 2px;
+  stroke-linecap: round;
+  stroke-linejoin: round;
+  stroke: #f8f8f2;
+}
+#toolbar button:hover path {
+  stroke: #50fa7b;
+}
+#toolbar.playing button {
+  display: initial;
+}
+#information {
+  width: calc(100vw - 2em);
+  max-width: 50em;
+  padding: 1em 1em 0;
+}
+#information > article {
+  max-height: calc(100vh - 10em);
+  overflow-y: auto;
+}
+#information > article > * {
+  padding-bottom: 0.2rem;
+}
+#information > form {
+  text-align: center;
+}
+#information h1 {
+  font-size: 120%;
+}
+#information h2 {
+  font-size: 110%;
+  margin-top: 1rem;
+}
+#information a {
+  cursor: pointer;
+  text-decoration: underline;
+}
+#information a:hover {
+  color: #50fa7b;
+}
+#information-close {
+  cursor: pointer;
+  padding: 1em 2em;
+  text-decoration: underline;
+}
+#information-close:hover {
+  color: #50fa7b;
+}
